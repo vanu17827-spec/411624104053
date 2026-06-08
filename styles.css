@@ -1,0 +1,120 @@
+p{
+    font-size: xx-large;
+    font-weight: bolder;
+}
+h1{
+    padding: 20px;
+    border: 2px solid goldenrod;
+    margin: 20px;
+}
+img{
+    height: 500px;
+    width: 500px;
+    background-color: white;
+}
+video{
+    width: 100%;
+    height: auto;
+}
+.imgvideo{
+    background-color: white;
+    padding: 2px;
+    width: 300px;
+
+}
+#p1{
+    font-weight:600;
+    font-style:italic;
+}
+#p2{
+    font-style:oblique;
+}
+ol{
+    list-style-type: upper-roman;
+}
+ul{
+    list-style-type: disc;
+}
+table, td,th{
+    border: 1px solid white;
+    border-collapse: collapse;
+}
+th{
+    background-color: aliceblue;
+}
+button{
+    background-color: goldenrod;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px;
+}
+button:hover{
+    background-color: brown; 
+}
+form{
+    height: 400px;
+    width: 25%;
+    background-color: gray;
+    border-radius: 20px;
+    padding: 20px;
+}
+.grid{
+    display: grid;
+}
+#one{
+    grid-row: 1/2;
+    background-color: red;
+}
+#two{
+    grid-row: 1/2;
+    background-color: blue;
+}
+#three{
+    grid-row: 1/2;
+    background-color: green;
+    height: 20px;
+}
+#four{
+    grid-row: 2/3;
+    background-color: yellow;
+    height: 20px;
+}
+#five{
+    grid-row: 2/3;
+    background-color: purple;
+    height: 20px;
+}
+#six{
+    grid-row: 2/3;
+    background-color: orange;
+    height: 20px;
+}
+.images{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    
+}
+/*@media (max-width: 1024px){
+    img{
+        height: auto;
+        width: 100%;
+        background-color: rgb(255, 9, 9);
+        padding: 100px;
+    }
+}/*
+/* desktop*/
+@media (min-width: 1024px){
+    nav{
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+    }
+    .grid{
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+    }
+}
+nav{
+    display:flex;
+    flex-direction: column;
+}
