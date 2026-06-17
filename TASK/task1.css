@@ -1,0 +1,66 @@
+body{
+text-align:center;
+}
+
+nav{
+display:flex;
+flex-direction:column;
+background:black;
+padding:20px;
+}
+
+nav a{
+color:aqua;
+text-decoration:none;
+padding:10px;
+}
+
+@media(min-width:768px){
+nav{
+flex-direction:row;
+justify-content:center;
+gap:30px;
+}
+}
+img{
+width:300px;
+border-color:rgb(11, 224, 239);
+border-width:100px;
+border-radius:20px;
+}
+video{
+width:100x;
+padding:5px;;
+background:blue;
+}
+table{
+margin:auto;
+border-spacing:initial;
+}
+th,td{
+border:1px solid black;
+padding:20px;
+}
+/* Button */
+button{
+background:blue;
+padding:15px;
+border:none;
+margin:30px;
+}
+button:hover{
+background:black;
+color:rgb(6, 205, 240);
+}
+/* Grid (Desktop First) */
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px;
+}
+.grid div{
+background:lightblue;
+padding:20px;
+
+}
+
